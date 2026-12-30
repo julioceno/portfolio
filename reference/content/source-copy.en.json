@@ -1,0 +1,1598 @@
+{
+  "locale": "en",
+  "title": "Júlio Nepomuceno — Software Engineer & AI Engineer",
+  "description": "Júlio Nepomuceno’s portfolio: Software Engineer and AI Engineer, backend, distributed systems and applied AI.",
+  "header": [
+    {
+      "kind": "a",
+      "text": "/home/julioceno",
+      "href": "#inicio",
+      "ariaLabel": "Júlio Nepomuceno, home"
+    },
+    {
+      "kind": "button",
+      "text": "Menu"
+    },
+    {
+      "kind": "a",
+      "text": "About",
+      "href": "#sobre"
+    },
+    {
+      "kind": "a",
+      "text": "Approach",
+      "href": "#arquitetura"
+    },
+    {
+      "kind": "a",
+      "text": "Career",
+      "href": "#trajetoria"
+    },
+    {
+      "kind": "a",
+      "text": "Projects",
+      "href": "#projetos"
+    },
+    {
+      "kind": "a",
+      "text": "Stack",
+      "href": "#stack"
+    },
+    {
+      "kind": "a",
+      "text": "Contact",
+      "href": "#contato"
+    },
+    {
+      "kind": "a",
+      "text": "PT",
+      "href": "./"
+    },
+    {
+      "kind": "span",
+      "text": "/"
+    },
+    {
+      "kind": "a",
+      "text": "EN",
+      "href": "en.html"
+    }
+  ],
+  "sections": {
+    "orbita": [
+      {
+        "kind": "image-alt",
+        "text": "Júlio Nepomuceno",
+        "src": "profile-current.jpeg"
+      },
+      {
+        "kind": "p",
+        "text": "Software engineering · Rio de Janeiro, BR"
+      },
+      {
+        "kind": "h1",
+        "text": "Júlio Nepomuceno.",
+        "id": "name"
+      },
+      {
+        "kind": "p",
+        "text": "Software Engineer/AI Engineer/Software Architecture"
+      },
+      {
+        "kind": "p",
+        "text": "Currently at Bradesco, I develop high-impact banking and financial systems, connecting architecture, code and operations. My focus is on Java, distributed systems, cloud and applied AI."
+      },
+      {
+        "kind": "a",
+        "text": "Bradesco",
+        "href": "#trajetoria"
+      },
+      {
+        "kind": "a",
+        "text": "Get in touch",
+        "href": "#contato"
+      },
+      {
+        "kind": "a",
+        "text": "Download résumé",
+        "href": "resume-julio-nepomuceno-en.pdf",
+        "title": "Resume PDF"
+      }
+    ],
+    "sobre": [
+      {
+        "kind": "span",
+        "text": "About me"
+      },
+      {
+        "kind": "h2",
+        "text": "The human side of engineering."
+      },
+      {
+        "kind": "p",
+        "text": "I'm Júlio Nepomuceno, a Software Engineer at Bradesco."
+      },
+      {
+        "kind": "p",
+        "text": "My experience spans high-impact banking and financial systems, APIs and production integrations. I work with backend engineering, distributed architecture and AI applied to software engineering, with a focus on reliability, consistency and system operations."
+      },
+      {
+        "kind": "p",
+        "text": "Outside work, I build personal projects and explore AI agents, automation and spec-driven development to solve real problems."
+      },
+      {
+        "kind": "dt",
+        "text": "Location"
+      },
+      {
+        "kind": "dd",
+        "text": "Rio de Janeiro, Brazil"
+      },
+      {
+        "kind": "dt",
+        "text": "Specialty"
+      },
+      {
+        "kind": "dd",
+        "text": "Backend, architecture & AI"
+      },
+      {
+        "kind": "dt",
+        "text": "Languages"
+      },
+      {
+        "kind": "dd",
+        "text": "Portuguese · English"
+      },
+      {
+        "kind": "dt",
+        "text": "Certifications"
+      },
+      {
+        "kind": "dd",
+        "text": "AZ-900 · DP-900 · AZ-104"
+      }
+    ],
+    "arquitetura": [
+      {
+        "kind": "span",
+        "text": "How I work"
+      },
+      {
+        "kind": "h2",
+        "text": "How I think. How I build.",
+        "id": "thinking-title"
+      },
+      {
+        "kind": "p",
+        "text": "From understanding the problem to operating the system: five principles that guide my engineering approach."
+      },
+      {
+        "kind": "li",
+        "text": "UnderstandBefore writing code, I understand the problem.I explore the context, business rules, constraints and what actually needs to change. Technology is not my starting point."
+      },
+      {
+        "kind": "li",
+        "text": "DecideI make decisions with intention.I weigh simplicity, consistency, cost and maintainability. I prefer solutions that solve today's problem and can evolve tomorrow."
+      },
+      {
+        "kind": "li",
+        "text": "DesignI also design for when things fail.I consider concurrency, duplicate processing, resumption and recovery before implementation. The happy path is only the beginning."
+      },
+      {
+        "kind": "li",
+        "text": "OperateFor me, delivery doesn't end at deployment.I want to understand how systems behave in production, monitor metrics, investigate failures and make improvements safely."
+      },
+      {
+        "kind": "li",
+        "text": "EvolveI use AI to move faster, without outsourcing my thinking.I turn decisions into specifications, use agents to assist implementation and remain accountable for architecture, tests and outcomes."
+      },
+      {
+        "kind": "p",
+        "text": "Context & constraints"
+      },
+      {
+        "kind": "span",
+        "text": "01 / 05"
+      }
+    ],
+    "trajetoria": [
+      {
+        "kind": "span",
+        "text": "Career"
+      },
+      {
+        "kind": "h2",
+        "text": "My professional journey."
+      },
+      {
+        "kind": "p",
+        "text": "A career built through diverse challenges and growing responsibilities."
+      },
+      {
+        "kind": "h3",
+        "text": "Bradesco Bank"
+      },
+      {
+        "kind": "p",
+        "text": "Software Engineer"
+      },
+      {
+        "kind": "span",
+        "text": "Dec 2025 – present"
+      },
+      {
+        "kind": "p",
+        "text": "I develop and evolve critical systems that support Bradesco's branch operations, using Java and Spring Boot on the backend and Angular on the frontend. Beyond implementation, I participate in requirements refinement, solution design, planning and technical decisions, with a focus on data consistency and service reliability."
+      },
+      {
+        "kind": "summary",
+        "text": "Read moreRead less"
+      },
+      {
+        "kind": "h4",
+        "text": "Software engineering and integrations"
+      },
+      {
+        "kind": "li",
+        "text": "Development and maintenance of systems essential to branch operations, balancing business requirements and service reliability."
+      },
+      {
+        "kind": "li",
+        "text": "Development and enhancement of backend applications using Java and Spring Boot, along with frontend interfaces using Angular, TypeScript and JavaScript."
+      },
+      {
+        "kind": "li",
+        "text": "Implementation and maintenance of integrations with critical systems, ensuring effective communication between applications, failure handling and data consistency."
+      },
+      {
+        "kind": "li",
+        "text": "Working with data processing and asynchronous integrations, with attention to reliability and recovery scenarios."
+      },
+      {
+        "kind": "h4",
+        "text": "Architecture, technical decisions and delivery"
+      },
+      {
+        "kind": "li",
+        "text": "Participation in technical and functional refinement to clarify requirements, identify dependencies and assess implementation alternatives."
+      },
+      {
+        "kind": "li",
+        "text": "Contribution to technical decisions regarding solutions, integrations and system evolution, considering maintainability and operational requirements."
+      },
+      {
+        "kind": "li",
+        "text": "Support for delivery planning, effort estimation and tracking deadlines with the team."
+      },
+      {
+        "kind": "li",
+        "text": "Identification and resolution of technical blockers that could affect delivery."
+      },
+      {
+        "kind": "h4",
+        "text": "Quality and collaboration"
+      },
+      {
+        "kind": "li",
+        "text": "Collaboration with technology and business teams to align solutions with branch processes."
+      },
+      {
+        "kind": "li",
+        "text": "Participation in code reviews and continuous improvement, with a focus on application quality, maintainability and reliability."
+      },
+      {
+        "kind": "h3",
+        "text": "Livelo"
+      },
+      {
+        "kind": "p",
+        "text": "Software Engineer · Contractor through Inmetrics"
+      },
+      {
+        "kind": "span",
+        "text": "Oct 2024 – Dec 2025"
+      },
+      {
+        "kind": "p",
+        "text": "I worked as a full-stack engineer on Clube Livelo and points transfers, building microservices, BFFs and micro-frontends for recurring billing, plan management and points transactions. I also contributed to subscription payment regularization through Pix, the evolution of Clube Mini and the modernization of web and mobile experiences."
+      },
+      {
+        "kind": "summary",
+        "text": "Read moreRead less"
+      },
+      {
+        "kind": "h4",
+        "text": "Systems engineering and architecture"
+      },
+      {
+        "kind": "li",
+        "text": "Development and maintenance of microservices and BFFs using Spring Boot and NestJS for Clube Livelo and Points Transfer."
+      },
+      {
+        "kind": "li",
+        "text": "Development of services for recurring billing, plan management and points transfers between accounts."
+      },
+      {
+        "kind": "li",
+        "text": "Development of web applications, React micro-frontends and mobile applications using React Native."
+      },
+      {
+        "kind": "li",
+        "text": "Integration of services with MongoDB and Oracle DB, working across different parts of full-stack solutions."
+      },
+      {
+        "kind": "h4",
+        "text": "Key contributions"
+      },
+      {
+        "kind": "li",
+        "text": "Clube Mini and Clube Livelo evolution: contributed to the development of Clube Mini, expanding subscription offerings for customers and supporting continuous improvements."
+      },
+      {
+        "kind": "li",
+        "text": "Payment regularization using Pix: developed integrations to modernize subscription payment recovery, focusing on security, efficiency and user experience."
+      },
+      {
+        "kind": "li",
+        "text": "Web and mobile modernization: contributed directly to redesigning the Livelo app and Digital Commerce interfaces, focusing on user experience and platform performance."
+      },
+      {
+        "kind": "li",
+        "text": "Points Transfer Group: contributed to the development and launch of the feature across several parts of the solution, supporting reliable delivery and operation."
+      },
+      {
+        "kind": "h3",
+        "text": "Eureka Labs"
+      },
+      {
+        "kind": "p",
+        "text": "Software Development"
+      },
+      {
+        "kind": "span",
+        "text": "Sep 2021 – Oct 2024"
+      },
+      {
+        "kind": "p",
+        "text": "At Eureka Labs, I progressed from Software Developer to Software Engineer, working on projects for G10 Transportes and Transpanorama, as well as the company’s internal portals. As an engineer, I evolved ERP and logistics solutions at G10 and expanded my work to Banco Sicoob, with credit eligibility systems, and Sancor Seguros, with insurance purchasing solutions."
+      },
+      {
+        "kind": "li",
+        "text": "Software EngineerJan 2023 – Oct 2024"
+      },
+      {
+        "kind": "li",
+        "text": "Software DeveloperSep 2021 – Jan 2023"
+      },
+      {
+        "kind": "summary",
+        "text": "Read moreRead less"
+      },
+      {
+        "kind": "h4",
+        "text": "Software Engineer"
+      },
+      {
+        "kind": "li",
+        "text": "Banco Sicoob: developed internal systems to assess customer credit eligibility and improve banking operational workflows."
+      },
+      {
+        "kind": "li",
+        "text": "G10 Transportes: developed and evolved ERP systems and logistics workflows, supporting transportation processes."
+      },
+      {
+        "kind": "li",
+        "text": "Transpanorama: evolved software solutions for logistics and transportation."
+      },
+      {
+        "kind": "li",
+        "text": "Sancor Seguros: developed systems to expand insurance purchasing options and enable more granular configurations of existing insurance products."
+      },
+      {
+        "kind": "li",
+        "text": "Eureka Labs: evolved internal portals, integrations and corporate applications to improve business processes and workflows."
+      },
+      {
+        "kind": "li",
+        "text": "Development and enhancement of applications and integrations, contributing to technical analysis and collaborating across the team."
+      },
+      {
+        "kind": "li",
+        "text": "Support for colleagues and knowledge sharing to build solutions and address technical challenges."
+      },
+      {
+        "kind": "h4",
+        "text": "Software Developer"
+      },
+      {
+        "kind": "li",
+        "text": "G10 Transportes: contributed to the development of applications supporting logistics and transportation processes."
+      },
+      {
+        "kind": "li",
+        "text": "Transpanorama: developed solutions for projects in logistics and transportation."
+      },
+      {
+        "kind": "li",
+        "text": "Eureka Labs: developed internal portals to support operations and improve the company’s own workflows."
+      },
+      {
+        "kind": "li",
+        "text": "Development of web applications and APIs using React, NestJS, Node.js and Jest for testing."
+      },
+      {
+        "kind": "li",
+        "text": "Contributed to multiple projects while taking on growing technical responsibilities and collaborating on team deliveries."
+      },
+      {
+        "kind": "h3",
+        "text": "Programing Network"
+      },
+      {
+        "kind": "p",
+        "text": "Mobile Developer"
+      },
+      {
+        "kind": "span",
+        "text": "Mar – Sep 2021"
+      },
+      {
+        "kind": "p",
+        "text": "I developed mobile applications using React Native and Expo, contributing to the interface development lifecycle from prototyping to implementation, using TypeScript and Styled Components."
+      },
+      {
+        "kind": "summary",
+        "text": "Read moreRead less"
+      },
+      {
+        "kind": "h4",
+        "text": "Mobile development"
+      },
+      {
+        "kind": "li",
+        "text": "Implementation of React Native applications with Expo and TypeScript."
+      },
+      {
+        "kind": "li",
+        "text": "Development and styling of interfaces with Styled Components."
+      },
+      {
+        "kind": "li",
+        "text": "Participation in application prototyping, technical analysis and client interactions."
+      }
+    ],
+    "projetos": [
+      {
+        "kind": "span",
+        "text": "Outside work"
+      },
+      {
+        "kind": "h2",
+        "text": "Personal projects."
+      },
+      {
+        "kind": "p",
+        "text": "Products and engineering projects."
+      },
+      {
+        "kind": "a",
+        "text": "PRODUCT / PWAForgeAn installable, offline workout app with no sign-up. A mobile experience built for real training.ReactTypeScriptCypressView project",
+        "href": "projetos/forge-en.html"
+      },
+      {
+        "kind": "a",
+        "text": "FULL STACK / REALTIMESprint PokerReal-time collaborative estimation with simultaneous voting for agile teams.JavaSpring BootAngularView project",
+        "href": "projetos/sprint-poker-en.html"
+      },
+      {
+        "kind": "a",
+        "text": "BACKEND / ARCHITECTURESecureHubAuthentication and asynchronous communication services with clear separation of responsibilities and automated tests.JavaSpring BootKafkaView project",
+        "href": "projetos/securehub-en.html"
+      }
+    ],
+    "stack": [
+      {
+        "kind": "span",
+        "text": "Technical stack"
+      },
+      {
+        "kind": "h2",
+        "text": "Technologies & tools."
+      },
+      {
+        "kind": "p",
+        "text": "Professional experience, projects and technical expertise."
+      },
+      {
+        "kind": "h3",
+        "text": "Core stack",
+        "id": "stack-main-title"
+      },
+      {
+        "kind": "span",
+        "text": "Java"
+      },
+      {
+        "kind": "span",
+        "text": "Java"
+      },
+      {
+        "kind": "span",
+        "text": "Spring Boot"
+      },
+      {
+        "kind": "span",
+        "text": "Spring Boot"
+      },
+      {
+        "kind": "span",
+        "text": "Kafka"
+      },
+      {
+        "kind": "span",
+        "text": "Kafka"
+      },
+      {
+        "kind": "span",
+        "text": "Azure"
+      },
+      {
+        "kind": "span",
+        "text": "Azure"
+      },
+      {
+        "kind": "span",
+        "text": "SQL Server"
+      },
+      {
+        "kind": "span",
+        "text": "SQL Server"
+      },
+      {
+        "kind": "span",
+        "text": "PostgreSQL"
+      },
+      {
+        "kind": "span",
+        "text": "PostgreSQL"
+      },
+      {
+        "kind": "span",
+        "text": "Docker"
+      },
+      {
+        "kind": "span",
+        "text": "Docker"
+      },
+      {
+        "kind": "span",
+        "text": "OpenTelemetry"
+      },
+      {
+        "kind": "span",
+        "text": "OpenTelemetry"
+      },
+      {
+        "kind": "span",
+        "text": "React"
+      },
+      {
+        "kind": "span",
+        "text": "React"
+      },
+      {
+        "kind": "span",
+        "text": "React Native"
+      },
+      {
+        "kind": "span",
+        "text": "React Native"
+      },
+      {
+        "kind": "span",
+        "text": "Angular"
+      },
+      {
+        "kind": "span",
+        "text": "Angular"
+      },
+      {
+        "kind": "span",
+        "text": "Node.js"
+      },
+      {
+        "kind": "span",
+        "text": "Node.js"
+      },
+      {
+        "kind": "span",
+        "text": "Go"
+      },
+      {
+        "kind": "span",
+        "text": "Go"
+      },
+      {
+        "kind": "span",
+        "text": "TypeScript"
+      },
+      {
+        "kind": "span",
+        "text": "TypeScript"
+      },
+      {
+        "kind": "span",
+        "text": "NestJS"
+      },
+      {
+        "kind": "span",
+        "text": "NestJS"
+      },
+      {
+        "kind": "span",
+        "text": "Grafana"
+      },
+      {
+        "kind": "span",
+        "text": "Grafana"
+      },
+      {
+        "kind": "h3",
+        "text": "Applied AI",
+        "id": "stack-ai-title"
+      },
+      {
+        "kind": "image-alt",
+        "text": "Codex",
+        "src": "tech-icons/codex-official.svg"
+      },
+      {
+        "kind": "a",
+        "text": "Claude",
+        "href": "https://claude.com/",
+        "ariaLabel": "Claude — official website",
+        "title": "Claude"
+      },
+      {
+        "kind": "a",
+        "text": "Spec Kit",
+        "href": "https://github.com/github/spec-kit",
+        "ariaLabel": "Spec Kit — official website",
+        "title": "Spec Kit"
+      },
+      {
+        "kind": "summary",
+        "text": "View full stackHide full stackAdditional technologies and tools by specialty"
+      },
+      {
+        "kind": "h3",
+        "text": "Java & services"
+      },
+      {
+        "kind": "span",
+        "text": "Spring MVC"
+      },
+      {
+        "kind": "span",
+        "text": "Spring MVC"
+      },
+      {
+        "kind": "span",
+        "text": "Spring Data JPA"
+      },
+      {
+        "kind": "span",
+        "text": "Spring Data JPA"
+      },
+      {
+        "kind": "span",
+        "text": "Spring Security"
+      },
+      {
+        "kind": "span",
+        "text": "Spring Security"
+      },
+      {
+        "kind": "span",
+        "text": "Hibernate"
+      },
+      {
+        "kind": "span",
+        "text": "Hibernate"
+      },
+      {
+        "kind": "span",
+        "text": "JDBC"
+      },
+      {
+        "kind": "span",
+        "text": "JDBC"
+      },
+      {
+        "kind": "span",
+        "text": "Maven"
+      },
+      {
+        "kind": "span",
+        "text": "Maven"
+      },
+      {
+        "kind": "span",
+        "text": "Lombok"
+      },
+      {
+        "kind": "span",
+        "text": "Lombok"
+      },
+      {
+        "kind": "span",
+        "text": "JavaFX"
+      },
+      {
+        "kind": "span",
+        "text": "JavaFX"
+      },
+      {
+        "kind": "span",
+        "text": "Scene Builder"
+      },
+      {
+        "kind": "span",
+        "text": "Scene Builder"
+      },
+      {
+        "kind": "span",
+        "text": "REST"
+      },
+      {
+        "kind": "span",
+        "text": "REST"
+      },
+      {
+        "kind": "span",
+        "text": "gRPC"
+      },
+      {
+        "kind": "span",
+        "text": "gRPC"
+      },
+      {
+        "kind": "span",
+        "text": "Microservices"
+      },
+      {
+        "kind": "span",
+        "text": "Microservices"
+      },
+      {
+        "kind": "h3",
+        "text": "Node.js & Go"
+      },
+      {
+        "kind": "span",
+        "text": "Express"
+      },
+      {
+        "kind": "span",
+        "text": "Express"
+      },
+      {
+        "kind": "span",
+        "text": "LoopBack"
+      },
+      {
+        "kind": "span",
+        "text": "LoopBack"
+      },
+      {
+        "kind": "span",
+        "text": "FeathersJS"
+      },
+      {
+        "kind": "span",
+        "text": "FeathersJS"
+      },
+      {
+        "kind": "span",
+        "text": "Deno"
+      },
+      {
+        "kind": "span",
+        "text": "Deno"
+      },
+      {
+        "kind": "span",
+        "text": "JavaScript"
+      },
+      {
+        "kind": "span",
+        "text": "JavaScript"
+      },
+      {
+        "kind": "span",
+        "text": "Gin"
+      },
+      {
+        "kind": "span",
+        "text": "Gin"
+      },
+      {
+        "kind": "span",
+        "text": "tRPC"
+      },
+      {
+        "kind": "span",
+        "text": "tRPC"
+      },
+      {
+        "kind": "span",
+        "text": "Zod"
+      },
+      {
+        "kind": "span",
+        "text": "Zod"
+      },
+      {
+        "kind": "span",
+        "text": "Prisma"
+      },
+      {
+        "kind": "span",
+        "text": "Prisma"
+      },
+      {
+        "kind": "h3",
+        "text": "Frontend & mobile"
+      },
+      {
+        "kind": "span",
+        "text": "Next.js"
+      },
+      {
+        "kind": "span",
+        "text": "Next.js"
+      },
+      {
+        "kind": "span",
+        "text": "Expo"
+      },
+      {
+        "kind": "span",
+        "text": "Expo"
+      },
+      {
+        "kind": "span",
+        "text": "React Router"
+      },
+      {
+        "kind": "span",
+        "text": "React Router"
+      },
+      {
+        "kind": "span",
+        "text": "Vite"
+      },
+      {
+        "kind": "span",
+        "text": "Vite"
+      },
+      {
+        "kind": "span",
+        "text": "Tailwind CSS"
+      },
+      {
+        "kind": "span",
+        "text": "Tailwind CSS"
+      },
+      {
+        "kind": "span",
+        "text": "Material UI"
+      },
+      {
+        "kind": "span",
+        "text": "Material UI"
+      },
+      {
+        "kind": "span",
+        "text": "Formik"
+      },
+      {
+        "kind": "span",
+        "text": "Formik"
+      },
+      {
+        "kind": "span",
+        "text": "React Final Form"
+      },
+      {
+        "kind": "span",
+        "text": "React Final Form"
+      },
+      {
+        "kind": "span",
+        "text": "MobX"
+      },
+      {
+        "kind": "span",
+        "text": "MobX"
+      },
+      {
+        "kind": "span",
+        "text": "Framer Motion"
+      },
+      {
+        "kind": "span",
+        "text": "Framer Motion"
+      },
+      {
+        "kind": "span",
+        "text": "HTML5"
+      },
+      {
+        "kind": "span",
+        "text": "HTML5"
+      },
+      {
+        "kind": "span",
+        "text": "CSS3"
+      },
+      {
+        "kind": "span",
+        "text": "CSS3"
+      },
+      {
+        "kind": "span",
+        "text": "Figma"
+      },
+      {
+        "kind": "span",
+        "text": "Figma"
+      },
+      {
+        "kind": "h3",
+        "text": "Data & messaging"
+      },
+      {
+        "kind": "span",
+        "text": "MySQL"
+      },
+      {
+        "kind": "span",
+        "text": "MySQL"
+      },
+      {
+        "kind": "span",
+        "text": "MongoDB"
+      },
+      {
+        "kind": "span",
+        "text": "MongoDB"
+      },
+      {
+        "kind": "span",
+        "text": "Redis"
+      },
+      {
+        "kind": "span",
+        "text": "Redis"
+      },
+      {
+        "kind": "span",
+        "text": "H2 Database"
+      },
+      {
+        "kind": "span",
+        "text": "H2 Database"
+      },
+      {
+        "kind": "span",
+        "text": "Flyway"
+      },
+      {
+        "kind": "span",
+        "text": "Flyway"
+      },
+      {
+        "kind": "span",
+        "text": "Azure Service Bus"
+      },
+      {
+        "kind": "span",
+        "text": "Azure Service Bus"
+      },
+      {
+        "kind": "span",
+        "text": "Amazon SQS"
+      },
+      {
+        "kind": "span",
+        "text": "Amazon SQS"
+      },
+      {
+        "kind": "span",
+        "text": "Amazon SNS"
+      },
+      {
+        "kind": "span",
+        "text": "Amazon SNS"
+      },
+      {
+        "kind": "h3",
+        "text": "Microsoft Azure"
+      },
+      {
+        "kind": "span",
+        "text": "Azure Functions"
+      },
+      {
+        "kind": "span",
+        "text": "Azure Functions"
+      },
+      {
+        "kind": "span",
+        "text": "Azure Blob Storage"
+      },
+      {
+        "kind": "span",
+        "text": "Azure Blob Storage"
+      },
+      {
+        "kind": "span",
+        "text": "Azure API Management"
+      },
+      {
+        "kind": "span",
+        "text": "Azure API Management"
+      },
+      {
+        "kind": "span",
+        "text": "Azure Virtual Machines"
+      },
+      {
+        "kind": "span",
+        "text": "Azure Virtual Machines"
+      },
+      {
+        "kind": "span",
+        "text": "Microsoft Entra ID"
+      },
+      {
+        "kind": "span",
+        "text": "Microsoft Entra ID"
+      },
+      {
+        "kind": "h3",
+        "text": "Amazon Web Services"
+      },
+      {
+        "kind": "span",
+        "text": "AWS"
+      },
+      {
+        "kind": "span",
+        "text": "AWS"
+      },
+      {
+        "kind": "span",
+        "text": "Amazon S3"
+      },
+      {
+        "kind": "span",
+        "text": "Amazon S3"
+      },
+      {
+        "kind": "span",
+        "text": "Amazon EC2"
+      },
+      {
+        "kind": "span",
+        "text": "Amazon EC2"
+      },
+      {
+        "kind": "span",
+        "text": "Amazon EKS"
+      },
+      {
+        "kind": "span",
+        "text": "Amazon EKS"
+      },
+      {
+        "kind": "span",
+        "text": "AWS Lambda"
+      },
+      {
+        "kind": "span",
+        "text": "AWS Lambda"
+      },
+      {
+        "kind": "span",
+        "text": "Amazon EventBridge"
+      },
+      {
+        "kind": "span",
+        "text": "Amazon EventBridge"
+      },
+      {
+        "kind": "h3",
+        "text": "Infrastructure & delivery"
+      },
+      {
+        "kind": "span",
+        "text": "Kubernetes"
+      },
+      {
+        "kind": "span",
+        "text": "Kubernetes"
+      },
+      {
+        "kind": "span",
+        "text": "Terraform"
+      },
+      {
+        "kind": "span",
+        "text": "Terraform"
+      },
+      {
+        "kind": "span",
+        "text": "Linux"
+      },
+      {
+        "kind": "span",
+        "text": "Linux"
+      },
+      {
+        "kind": "span",
+        "text": "Git"
+      },
+      {
+        "kind": "span",
+        "text": "Git"
+      },
+      {
+        "kind": "span",
+        "text": "GitHub"
+      },
+      {
+        "kind": "span",
+        "text": "GitHub"
+      },
+      {
+        "kind": "span",
+        "text": "GitHub Actions"
+      },
+      {
+        "kind": "span",
+        "text": "GitHub Actions"
+      },
+      {
+        "kind": "span",
+        "text": "Argo CD"
+      },
+      {
+        "kind": "span",
+        "text": "Argo CD"
+      },
+      {
+        "kind": "span",
+        "text": "Control-M"
+      },
+      {
+        "kind": "span",
+        "text": "Control-M"
+      },
+      {
+        "kind": "span",
+        "text": "Bash"
+      },
+      {
+        "kind": "span",
+        "text": "Bash"
+      },
+      {
+        "kind": "span",
+        "text": "Vercel"
+      },
+      {
+        "kind": "span",
+        "text": "Vercel"
+      },
+      {
+        "kind": "span",
+        "text": "Monorepo"
+      },
+      {
+        "kind": "span",
+        "text": "Monorepo"
+      },
+      {
+        "kind": "span",
+        "text": "npm"
+      },
+      {
+        "kind": "span",
+        "text": "npm"
+      },
+      {
+        "kind": "span",
+        "text": "Yarn"
+      },
+      {
+        "kind": "span",
+        "text": "Yarn"
+      },
+      {
+        "kind": "span",
+        "text": "Babel"
+      },
+      {
+        "kind": "span",
+        "text": "Babel"
+      },
+      {
+        "kind": "h3",
+        "text": "Observability"
+      },
+      {
+        "kind": "span",
+        "text": "Micrometer"
+      },
+      {
+        "kind": "span",
+        "text": "Micrometer"
+      },
+      {
+        "kind": "span",
+        "text": "Prometheus"
+      },
+      {
+        "kind": "span",
+        "text": "Prometheus"
+      },
+      {
+        "kind": "span",
+        "text": "Grafana Tempo"
+      },
+      {
+        "kind": "span",
+        "text": "Grafana Tempo"
+      },
+      {
+        "kind": "span",
+        "text": "Dynatrace"
+      },
+      {
+        "kind": "span",
+        "text": "Dynatrace"
+      },
+      {
+        "kind": "h3",
+        "text": "Testing & quality"
+      },
+      {
+        "kind": "span",
+        "text": "JUnit"
+      },
+      {
+        "kind": "span",
+        "text": "JUnit"
+      },
+      {
+        "kind": "span",
+        "text": "Mockito"
+      },
+      {
+        "kind": "span",
+        "text": "Mockito"
+      },
+      {
+        "kind": "span",
+        "text": "Jest"
+      },
+      {
+        "kind": "span",
+        "text": "Jest"
+      },
+      {
+        "kind": "span",
+        "text": "Vitest"
+      },
+      {
+        "kind": "span",
+        "text": "Vitest"
+      },
+      {
+        "kind": "span",
+        "text": "Cypress"
+      },
+      {
+        "kind": "span",
+        "text": "Cypress"
+      },
+      {
+        "kind": "span",
+        "text": "ESLint"
+      },
+      {
+        "kind": "span",
+        "text": "ESLint"
+      },
+      {
+        "kind": "span",
+        "text": "Prettier"
+      },
+      {
+        "kind": "span",
+        "text": "Prettier"
+      },
+      {
+        "kind": "h3",
+        "text": "Artificial intelligence & agents"
+      },
+      {
+        "kind": "image-alt",
+        "text": "ChatGPT",
+        "src": "tech-icons/chatgpt-official.svg"
+      },
+      {
+        "kind": "a",
+        "text": "Gemini",
+        "href": "https://gemini.google.com/",
+        "ariaLabel": "Gemini — official website",
+        "title": "Gemini"
+      },
+      {
+        "kind": "a",
+        "text": "TensorFlow",
+        "href": "https://www.tensorflow.org/",
+        "ariaLabel": "TensorFlow — official website",
+        "title": "TensorFlow"
+      },
+      {
+        "kind": "p",
+        "text": "Practices and concepts"
+      },
+      {
+        "kind": "span",
+        "text": "LLMs"
+      },
+      {
+        "kind": "span",
+        "text": "AI agents"
+      },
+      {
+        "kind": "span",
+        "text": "Prompt engineering"
+      },
+      {
+        "kind": "span",
+        "text": "Tool calling"
+      },
+      {
+        "kind": "span",
+        "text": "Model integration"
+      },
+      {
+        "kind": "span",
+        "text": "Automation"
+      },
+      {
+        "kind": "span",
+        "text": "SDD"
+      },
+      {
+        "kind": "span",
+        "text": "Output validation"
+      },
+      {
+        "kind": "span",
+        "text": "Generative AI"
+      },
+      {
+        "kind": "button",
+        "text": "Hide full stack"
+      }
+    ],
+    "formacao": [
+      {
+        "kind": "span",
+        "text": "Professional credentials"
+      },
+      {
+        "kind": "h2",
+        "text": "Education & certifications."
+      },
+      {
+        "kind": "h3",
+        "text": "Microsoft certifications"
+      },
+      {
+        "kind": "image-alt",
+        "text": "Official Microsoft Certified badge",
+        "src": "az-associate.svg"
+      },
+      {
+        "kind": "span",
+        "text": "AZ-104"
+      },
+      {
+        "kind": "h3",
+        "text": "Azure Administrator Associate"
+      },
+      {
+        "kind": "p",
+        "text": "Microsoft · Certification"
+      },
+      {
+        "kind": "image-alt",
+        "text": "Official Microsoft Certified badge",
+        "src": "az-fundamentals.svg"
+      },
+      {
+        "kind": "span",
+        "text": "AZ-900"
+      },
+      {
+        "kind": "h3",
+        "text": "Azure Fundamentals"
+      },
+      {
+        "kind": "p",
+        "text": "Microsoft · Certification"
+      },
+      {
+        "kind": "image-alt",
+        "text": "Official Microsoft Certified badge",
+        "src": "az-fundamentals.svg"
+      },
+      {
+        "kind": "span",
+        "text": "DP-900"
+      },
+      {
+        "kind": "h3",
+        "text": "Azure Data Fundamentals"
+      },
+      {
+        "kind": "p",
+        "text": "Microsoft · Certification"
+      },
+      {
+        "kind": "h3",
+        "text": "Education and courses"
+      },
+      {
+        "kind": "image-alt",
+        "text": "UniCesumar",
+        "src": "unicesumar.png"
+      },
+      {
+        "kind": "h3",
+        "text": "Software Engineering"
+      },
+      {
+        "kind": "p",
+        "text": "UniCesumar"
+      },
+      {
+        "kind": "a",
+        "text": "English language courseOpen English",
+        "href": "course-certificates/open-english.png",
+        "ariaLabel": "View certificate — Open English",
+        "title": "View certificate (image in a new tab)"
+      },
+      {
+        "kind": "image-alt",
+        "text": "Open English",
+        "src": "openenglish.png"
+      },
+      {
+        "kind": "summary",
+        "text": "Other courses +"
+      },
+      {
+        "kind": "li",
+        "text": "Java and object-oriented programmingDevSuperior"
+      },
+      {
+        "kind": "a",
+        "text": "Java and object-oriented programmingDevSuperior",
+        "href": "course-certificates/java.pdf",
+        "ariaLabel": "View certificate — Java",
+        "title": "View certificate (PDF in a new tab)"
+      },
+      {
+        "kind": "li",
+        "text": "Go (Golang)Cod3r"
+      },
+      {
+        "kind": "a",
+        "text": "Go (Golang)Cod3r",
+        "href": "course-certificates/go.pdf",
+        "ariaLabel": "View certificate — Go",
+        "title": "View certificate (PDF in a new tab)"
+      },
+      {
+        "kind": "li",
+        "text": "Tailwind CSSHora de Codar"
+      },
+      {
+        "kind": "a",
+        "text": "Tailwind CSSHora de Codar",
+        "href": "course-certificates/tailwind.pdf",
+        "ariaLabel": "View certificate — Tailwind CSS",
+        "title": "View certificate (PDF in a new tab)"
+      },
+      {
+        "kind": "li",
+        "text": "Semana JS Expert 7.0Erick Wendel"
+      },
+      {
+        "kind": "a",
+        "text": "Semana JS Expert 7.0Erick Wendel",
+        "href": "course-certificates/js-expert.pdf",
+        "ariaLabel": "View certificate — Semana JS Expert 7.0",
+        "title": "View certificate (PDF in a new tab)"
+      },
+      {
+        "kind": "li",
+        "text": "NLW Journey — DevOpsRocketseat"
+      },
+      {
+        "kind": "a",
+        "text": "NLW Journey — DevOpsRocketseat",
+        "href": "course-certificates/nlw-devops.pdf",
+        "ariaLabel": "View certificate — NLW DevOps",
+        "title": "View certificate (PDF in a new tab)"
+      }
+    ],
+    "contato": [
+      {
+        "kind": "span",
+        "text": "Professional contact"
+      },
+      {
+        "kind": "h2",
+        "text": "juliocenolima@gmail.com",
+        "id": "contact-title"
+      },
+      {
+        "kind": "a",
+        "text": "juliocenolima@gmail.com",
+        "href": "mailto:juliocenolima@gmail.com"
+      },
+      {
+        "kind": "p",
+        "text": "Software engineering, architecture or an idea worth building."
+      },
+      {
+        "kind": "a",
+        "text": "LinkedIn",
+        "href": "https://www.linkedin.com/in/julioceno/"
+      },
+      {
+        "kind": "a",
+        "text": "GitHub",
+        "href": "https://github.com/julioceno"
+      },
+      {
+        "kind": "a",
+        "text": "Download résumé",
+        "href": "resume-julio-nepomuceno-en.pdf",
+        "title": "Resume PDF"
+      }
+    ]
+  },
+  "footer": [
+    {
+      "kind": "span",
+      "text": "Rio de Janeiro, Brazil"
+    },
+    {
+      "kind": "a",
+      "text": "/home/julioceno",
+      "href": "#inicio",
+      "ariaLabel": "Júlio Nepomuceno, home"
+    }
+  ]
+}

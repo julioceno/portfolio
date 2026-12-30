@@ -1,0 +1,58 @@
+{
+  "locale": "pt-BR",
+  "metadata": {
+    "title": "Júlio Nepomuceno — Software Engineer & AI Engineer",
+    "description": "Portfólio de Júlio Nepomuceno: Software Engineer e AI Engineer, backend, sistemas distribuídos e IA aplicada."
+  },
+  "header": {
+    "brand": "/home/julioceno",
+    "navigationLabel": "Navegação principal",
+    "mobileMenu": "Menu",
+    "links": [
+      {
+        "label": "Sobre",
+        "href": "#sobre"
+      },
+      {
+        "label": "Abordagem",
+        "href": "#arquitetura"
+      },
+      {
+        "label": "Trajetória",
+        "href": "#trajetoria"
+      },
+      {
+        "label": "Projetos",
+        "href": "#projetos"
+      },
+      {
+        "label": "Stack",
+        "href": "#stack"
+      },
+      {
+        "label": "Contato",
+        "href": "#contato"
+      }
+    ],
+    "languageLabel": "Idioma"
+  },
+  "hero": {
+    "eyebrow": "Engenharia de software · Rio de Janeiro, BR",
+    "firstName": "Júlio",
+    "lastName": "Nepomuceno",
+    "punctuation": ".",
+    "roles": [
+      "Software Engineer",
+      "AI Engineer",
+      "Software Architecture"
+    ],
+    "description": "Atualmente no Bradesco, desenvolvo sistemas bancários, financeiros e aplicações de alto impacto, conectando arquitetura, código e operação. Meu foco está em Java, sistemas distribuídos, cloud e IA aplicada.",
+    "descriptionBeforeEmployer": "Atualmente no",
+    "employer": "Bradesco",
+    "descriptionAfterEmployer": ", desenvolvo sistemas bancários, financeiros e aplicações de alto impacto, conectando arquitetura, código e operação. Meu foco está em Java, sistemas distribuídos, cloud e IA aplicada.",
+    "primaryAction": "Entre em contato",
+    "resumeAction": "Baixar currículo",
+    "resumeTitle": "Currículo em PDF",
+    "portraitAlt": "Júlio Nepomuceno"
+  }
+}
