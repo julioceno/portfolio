@@ -12,7 +12,8 @@
 }
 
 @theme inline {
-  --font-sans: var(--font-inter), system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  --font-sans: var(--font-inter), system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI',
+    sans-serif;
   --font-mono: ui-monospace, SFMono-Regular, Consolas, monospace;
 
   --text-hero-name: var(--hero-name-size);
@@ -90,5 +91,24 @@
     --hero-description-size: 1.0625rem;
     --hero-description-line-height: 1.75;
     --terminal-size: 1.0625rem;
+  }
+}
+
+:root {
+  --page-width: 71.375rem;
+  --page-gutter: 1.5rem;
+  --header-height: 3.75rem;
+
+  @media (max-width: 24.375rem) {
+    --page-gutter: 1.0625rem;
+  }
+
+  @variant md {
+    --header-height: 5.125rem;
+    --page-gutter: 3.375rem;
+  }
+
+  @media (min-width: 48rem) and (max-width: 62.5rem) {
+    --page-gutter: 2.25rem;
   }
 }

@@ -1,3 +1,5 @@
+import type { Locale } from '@/i18n/locale.types';
+
 export type Dictionary = {
   metadata: {
     title: string;
@@ -5,10 +7,13 @@ export type Dictionary = {
   };
   header: {
     brand: string;
+    homeLabel: string;
     navigationLabel: string;
     mobileMenu: string;
     links: readonly { label: string; href: string }[];
     languageLabel: string;
+    languages: Record<Locale, string>;
+    social: { github: string; linkedin: string };
   };
   hero: {
     eyebrow: string;
@@ -23,6 +28,7 @@ export type Dictionary = {
     primaryAction: string;
     resumeAction: string;
     resumeTitle: string;
+    resumeHref: string;
     portraitAlt: string;
   };
 };

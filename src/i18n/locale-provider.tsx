@@ -5,14 +5,22 @@ import { createContext, useEffect, useSyncExternalStore, type ReactNode } from '
 import type { Dictionary } from '@/content/dictionary';
 import { en } from '@/content/en';
 import { ptBR } from '@/content/pt-BR';
-import { defaultLocale, type Locale, type LocaleContextValue } from './locale.types';
+
+import { isLocale, localeCookieName, type Locale, type LocaleContextValue } from './locale.types';
 
 const dictionaries: Record<Locale, Dictionary> = { 'pt-BR': ptBR, en };
-const storageKey = 'portfolio.locale';
 const listeners = new Set<() => void>();
 let sessionLocale: Locale | undefined;
 
 export const LocaleContext = createContext<LocaleContextValue | null>(null);
+
+function readLocaleCookie() {
+  const prefix = `${localeCookieName}=`;
+  return document.cookie
+    .split('; ')
+    .find((cookie) => cookie.startsWith(prefix))
+    ?.slice(prefix.length);
+}
 
 function subscribe(listener: () => void) {
   listeners.add(listener);
@@ -21,35 +29,54 @@ function subscribe(listener: () => void) {
   };
 }
 
-function getLocale(): Locale {
-  if (sessionLocale) return sessionLocale;
-
-  try {
-    const saved = window.localStorage.getItem(storageKey);
-    return saved === 'en' || saved === defaultLocale ? saved : defaultLocale;
-  } catch {
-    return defaultLocale;
-  }
-}
-
 function setLocale(locale: Locale) {
   sessionLocale = locale;
+  document.documentElement.lang = locale;
+
   try {
-    window.localStorage.setItem(storageKey, locale);
-  } catch {}
+    const secure = window.location.protocol === 'https:' ? '; Secure' : '';
+    document.cookie = `${localeCookieName}=${locale}; Path=/; Max-Age=31536000; SameSite=Lax${secure}`;
+    if (readLocaleCookie() === locale) {
+      window.localStorage.removeItem(localeCookieName);
+    }
+  } catch {
+    // The current page still switches language if persistence is blocked.
+  }
+
   listeners.forEach((listener) => listener());
 }
 
-function getServerLocale(): Locale {
-  return defaultLocale;
+function migrateLegacyLocale() {
+  try {
+    if (readLocaleCookie() !== undefined) return;
+
+    const legacyLocale = window.localStorage.getItem(localeCookieName);
+    if (isLocale(legacyLocale)) setLocale(legacyLocale);
+  } catch {
+    // The server preference is sufficient if legacy storage is unavailable.
+  }
 }
 
-export function LocaleProvider({ children }: Readonly<{ children: ReactNode }>) {
-  const locale = useSyncExternalStore(subscribe, getLocale, getServerLocale);
+type LocaleProviderProps = Readonly<{
+  children: ReactNode;
+  initialLocale: Locale;
+  migrateLegacyPreference: boolean;
+}>;
+
+export function LocaleProvider({
+  children,
+  initialLocale,
+  migrateLegacyPreference,
+}: LocaleProviderProps) {
+  const locale = useSyncExternalStore(
+    subscribe,
+    () => sessionLocale ?? initialLocale,
+    () => initialLocale,
+  );
 
   useEffect(() => {
-    document.documentElement.lang = locale;
-  }, [locale]);
+    if (migrateLegacyPreference) migrateLegacyLocale();
+  }, [migrateLegacyPreference]);
 
   return (
     <LocaleContext.Provider value={{ locale, dictionary: dictionaries[locale], setLocale }}>

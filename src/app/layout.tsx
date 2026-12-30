@@ -1,10 +1,11 @@
 import type { Metadata } from 'next';
+import { cookies } from 'next/headers';
 import { Inter } from 'next/font/google';
 import type { ReactNode } from 'react';
 
 import { ptBR } from '@/content/pt-BR';
 import { LocaleProvider } from '@/i18n/locale-provider';
-import { defaultLocale } from '@/i18n/locale.types';
+import { defaultLocale, isLocale, localeCookieName } from '@/i18n/locale.types';
 import { siteUrl } from '@/lib/seo/site-url';
 import '@/styles/globals.css';
 
@@ -27,11 +28,16 @@ export const metadata: Metadata = {
   },
 };
 
-export default function RootLayout({ children }: Readonly<{ children: ReactNode }>) {
+export default async function RootLayout({ children }: Readonly<{ children: ReactNode }>) {
+  const preference = (await cookies()).get(localeCookieName);
+  const initialLocale = isLocale(preference?.value) ? preference.value : defaultLocale;
+
   return (
-    <html lang={defaultLocale} className={inter.variable}>
+    <html lang={initialLocale} className={inter.variable}>
       <body>
-        <LocaleProvider>{children}</LocaleProvider>
+        <LocaleProvider initialLocale={initialLocale} migrateLegacyPreference={!preference}>
+          {children}
+        </LocaleProvider>
       </body>
     </html>
   );
