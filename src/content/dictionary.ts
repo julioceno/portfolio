@@ -31,4 +31,14 @@ export type Dictionary = {
     resumeHref: string;
     portraitAlt: string;
   };
+  about: {
+    label: string;
+    title: readonly [string, string];
+    lead: string;
+    paragraphs: readonly string[];
+    facts: readonly { label: string; value: string | readonly string[] }[];
+  };
+  footer: {
+    location: string;
+  };
 };

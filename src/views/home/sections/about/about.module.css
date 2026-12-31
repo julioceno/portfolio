@@ -1,0 +1,124 @@
+.section {
+  display: grid;
+  gap: 1.5625rem;
+  width: min(var(--page-width), 100% - 2 * var(--page-gutter));
+  margin: 3rem auto 0;
+  padding: 1.875rem 0 3.5rem;
+  border-top: 1px solid var(--color-border);
+  scroll-margin-top: calc(var(--header-height) + 0.75rem);
+}
+
+.section:focus-visible {
+  outline: none;
+}
+
+.section:focus-visible .label {
+  outline: 2px solid var(--color-accent);
+  outline-offset: 4px;
+}
+
+.label {
+  width: fit-content;
+  margin-bottom: 0.75rem;
+  color: color-mix(in srgb, var(--color-muted) 60%, var(--color-accent));
+  font-family: var(--font-mono);
+  font-size: 0.75rem;
+  letter-spacing: 0.035em;
+}
+
+.title {
+  color: var(--color-foreground);
+  font-size: clamp(2.25rem, 9vw, 3rem);
+}
+
+.title br {
+  display: none;
+}
+
+.content p {
+  margin: 0 0 1.125rem;
+  color: var(--color-muted);
+  font-size: 1rem;
+  line-height: 1.6;
+}
+
+.content .lead {
+  color: var(--color-foreground);
+  font-size: 1.375rem;
+  font-weight: 500;
+  line-height: 1.4;
+  letter-spacing: -0.025em;
+}
+
+.facts {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  column-gap: 0.875rem;
+  margin-top: 1.8125rem;
+}
+
+.facts > div {
+  padding-block: 0.875rem;
+  border-top: 1px solid var(--color-border);
+}
+
+.facts dt {
+  margin-bottom: 0.25rem;
+  color: var(--color-dim);
+  font-size: 0.8125rem;
+}
+
+.facts dd {
+  color: var(--color-foreground);
+  font-size: 0.9375rem;
+  font-weight: 500;
+  letter-spacing: -0.02em;
+}
+
+.factEntry {
+  white-space: nowrap;
+  letter-spacing: -0.035em;
+}
+
+@media (min-width: 48rem) {
+  .section {
+    grid-template-columns: minmax(0, 4fr) minmax(0, 6fr);
+    gap: clamp(2.1875rem, 7vw, 6.5625rem);
+    margin-top: 0;
+    padding: 3rem 0 6rem;
+  }
+
+  .title {
+    font-size: clamp(2.25rem, 4.6vw, 3.875rem);
+  }
+
+  .title br {
+    display: initial;
+  }
+
+  .content p {
+    max-width: 42.5rem;
+    font-size: 1.0625rem;
+    line-height: 1.75;
+    letter-spacing: -0.015em;
+    text-wrap: pretty;
+  }
+
+  .content .lead {
+    font-size: clamp(1.3125rem, 2vw, 1.75rem);
+  }
+
+  .facts {
+    column-gap: 1.25rem;
+  }
+
+  .facts dd {
+    font-size: 1rem;
+  }
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  :global(html):has(.section) {
+    scroll-behavior: smooth;
+  }
+}
